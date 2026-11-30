@@ -14,5 +14,5 @@ class BaseModel(DeclarativeBase):
 
 
 def get_engine() -> Engine:
-    url = make_url(DATABASE_URL).set(drivername='postgresql+psycopg2')
+    url = make_url(DATABASE_URL).set(drivername='postgresql+psycopg')
     return create_engine(url)
